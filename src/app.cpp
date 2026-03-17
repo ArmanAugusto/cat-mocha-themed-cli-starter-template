@@ -9,14 +9,14 @@ using namespace catppuccin::mocha;
 
 void App::print_banner() const {
     std::cout << "\n";
-    std::cout << bg_surface0 << text << "  Jett CLI  " << reset << "\n";
+    std::cout << bg_surface0 << text << "  CLI  " << reset << "\n";
     std::cout << heading("Catppuccin Mocha Starter Template") << "\n";
     std::cout << muted("A clean starting point for a modern C++ terminal app.") << "\n";
     std::cout << "\n";
 }
 
 void App::print_usage() const {
-    std::cout << label("Usage:") << " jett <command> [options]\n\n";
+    std::cout << label("Usage:") << " cli <command> [options]\n\n";
 
     std::cout << label("Commands:") << "\n";
     std::cout << "  " << accent("help")    << "      Show help\n";
@@ -26,10 +26,10 @@ void App::print_usage() const {
     std::cout << "\n";
 
     std::cout << label("Examples:") << "\n";
-    std::cout << "  jett help\n";
-    std::cout << "  jett version\n";
-    std::cout << "  jett demo\n";
-    std::cout << "  jett greet Arman\n";
+    std::cout << "  cli help\n";
+    std::cout << "  cli version\n";
+    std::cout << "  cli demo\n";
+    std::cout << "  cli greet Arman\n";
     std::cout << "\n";
 }
 
